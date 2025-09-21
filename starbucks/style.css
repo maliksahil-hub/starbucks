@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 17vh;
+    box-shadow: 0 0 10px grey;
+    
+
+}
+.navbar img{
+    margin-top:-4px;
+}
+
+.nav-left img{
+    height: 70px;
+    width: 70px;
+    margin-bottom: 2px;
+    margin-left:30px;
+    margin-top:30px;
+}
+.nav-list{
+    display: flex;
+
+}
+.nav-left ul {
+    display: flex;
+    margin-left:8%;
+    cursor: pointer;
+
+    
+}
+
+.nav-left ul li {
+    display: flex;
+    margin-top:-6%;
+    padding:10px;
+    font-weight:bold;
+    
+}
+.nav-left  a{
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.nav-left a:hover{
+    color: darkgreen;
+}
+.nav-left ul li:hover{
+    color:darkgreen;
+
+}
+.find {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    margin-top:-5%;
+    margin-right:5%;
+    font-weight:bold;
+    font-size: 1.2rem;
+    
+}
+
+.store{
+    padding:5px;
+}
+.find i{
+    padding:5px;
+}
+.nav-right:hover {
+    color:darkgreen;
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-right:-20%;
+    padding:10px;
+}
+.btn {
+    padding:10px;
+    margin-top:-10px;
+    
+    
+}
+#btn1{
+    padding:10px;
+    margin-right:10px;
+    border:1px solid black;
+    border-radius: 10%;
+    background-color: white;
+    color: black;
+}
+#btn1:hover{
+    background-color: black;
+    color:white;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+#btn2{
+    padding:10px;
+    margin-right:10px;
+    border:1x solid black;
+    border-radius: 10%;
+    background-color: black;
+    color: white;
+}
+.maincontent{
+    background-color: #044a20;
+    height: 100vh;
+    width: 100%;
+    margin-top:20px;
+}
+.maincontent img{
+    height: 100vh;
+}
+.lines{
+    display: flex;
+    margin-left:60%;
+    margin-top:-40%;
+    padding:20px;
+    font-size: 3.5rem;
+    color: white;
+
+}
+.para{
+    margin-left:57%;
+    font-size:2rem;
+    margin-top:-2%;
+    color:white;
+}
+.viewTheMenu{
+    margin-left:72%;
+   height: 100px;
+   width: 140px;
+    margin-top:10px;
+    padding:10px;
+}
+#viewBtn{
+    height: 50px;
+    width: 140px;
+    border:1px solid white;
+    background-color: #044a20;
+    color: white;
+    font-size:1.2rem;
+    border-radius: 20px;
+    cursor:pointer;
+}
+#viewBtn:hover{
+    background-color: #033818;
+}
+.nextop{
+    margin-top:2%;
+    background-color:#e0de92;
+    height: 100vh;
+    width:100%;
+}
+.menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    nav-left ul {
+        display: none;
+        flex-direction: column;
+        background: #333;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+    }
+     .menu-toggle {
+        display: block;
+    }

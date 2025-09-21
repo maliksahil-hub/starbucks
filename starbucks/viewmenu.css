@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    height: 17vh;
+    box-shadow: 0 0 10px grey;
+    
+
+}
+.navbar img{
+    margin-top:-4px;
+}
+
+.nav-left img{
+    height: 70px;
+    width: 70px;
+    margin-bottom: 2px;
+    margin-left:30px;
+    margin-top:30px;
+}
+.nav-list{
+    display: flex;
+
+}
+.nav-left ul {
+    display: flex;
+    margin-left:8%;
+     cursor: pointer;
+
+    
+}
+
+.nav-left ul li {
+    display: flex;
+    margin-top:-6%;
+    padding:10px;
+    font-weight:bold;
+    
+}
+.nav-left  a{
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.nav-left a:hover{
+    color: darkgreen;
+}
+.nav-left ul li:hover{
+    color:darkgreen;
+
+}
+.content h1{
+    margin-left:33%;
+    font-size:4rem;
+    color: #044a20;
+}
+.coffee{
+    margin-top:2%;
+    background-color: #ccbf8b;
+    height: 100vh;
+    width:100%;
+}
+.image img{
+    margin-top:2%;
+    height: 90vh;
+
+}
+.text{
+    margin-left:63%;
+    margin-top:-39%;
+    font-size:3rem;
+    color: #044a20;
+    font-weight:bold;
+}
+.para{
+    margin-left:60%;
+    margin-top:2%;
+    font-size:1.5rem;
+    color: #044a20;
+}
+#orderBtn{
+    margin-left:70%;
+    margin-top:2%;
+    padding:10px;
+    background-color:#ccbf8b;
+    border:1px solid #044a20;
+    color:#044a20;
+    font-size:1.2rem;
+    border-radius: 10px;
+    cursor:pointer;
+}
+.secondcontent{
+      margin-top:2%;
+    background-color: #ccbf8b;
+    height: 100vh;
+    width:100%;
+}
+.icedcup{
+     margin-top:2%;
+    height: 90vh;
+    
+}
+.icedcup img{
+    height: 90vh;
+    margin-top:2%;
+    margin-left:55%;
+
+}
+.coffeecontent h1{
+    margin-left:2%;
+    margin-top:-35%;
+    font-size:3rem;
+    color:#044a20;
+}
+.paracoffee{
+    margin-left:2%;
+    margin-top:3%;
+    font-size: 1.6rem;
+    color:#044a20;
+}
+#orderHurry{
+    margin-left:15%;
+    margin-top:5%;
+    padding:20px;
+    background-color: #ccbf8b;
+    border:1px solid black;
+    border-radius: 15px;
+    color: #044a20;
+    font-size:1.2rem;
+}
